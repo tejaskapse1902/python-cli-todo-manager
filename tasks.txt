@@ -1,2 +1,4 @@
 Drink water 
 Add salt
+Drink water
+Go for walk
